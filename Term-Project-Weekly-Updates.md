@@ -1,5 +1,5 @@
 | Week number  |  Tasks      |Duration  |  Type of task      |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | 1|  Testing commit with sample commit, creating issues |2h|Practical|
 | 2  |  Researching about git and wiki  |2h|Research|
 | 3| Creating new labels  |1.5h|Practical|
