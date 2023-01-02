@@ -1,7 +1,7 @@
 ## This page states Requirements of an Data Aggregation Application. The Application is a system that will be created to help the customer to aggregate the information that they encounter from different resources.
 ## Requirements Specification ( Answering "WHAT" )
 The requirements specification of the application can be divided into two parts: User requirements and system requirements
-##System requirements:
+## System requirements:
 *	The system must allow the user to save the links of the resources
 *	The system must allow the user to access the saved links
 *	The system must allow the user to accumulate information in user account
@@ -23,7 +23,7 @@ The requirements specification of the application can be divided into two parts:
 *	The system must allow the the user to sign up
 *	The system must allow the the user to logout.
 *	The system must filter the post according to the people that user follows.
-##User requirements:
+## User requirements:
 *	The user must be able to signup into the system.
 *	The user must be able to log in to the system
 *	The user must be able to post a link of his/her choice.
