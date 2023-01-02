@@ -10,7 +10,7 @@
 | 8  | MYSQL database added  |2h|Practical|
 | 9| Enhancing Application appearance  |1h|Practical|
 | 10  | -  |0h|-|
-| 11| -  |-|0h|
+| 11| -  |0h|-|
 | 12  | Structured of project changed, adding new modules and discarding old ones |4h|Practical|
 | 13  | Dockerizing project on local machine, fixing errors, profile view added, posts and likes added  |14h|Research and Practical|
 | 14  | Profile view added, following feature added, Dockerizing and Deploying Project on AWS |18h|Research and Practical|
