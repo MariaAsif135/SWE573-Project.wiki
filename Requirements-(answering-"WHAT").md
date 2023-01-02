@@ -23,7 +23,7 @@ The requirements specification of the application can be divided into two parts:
 *	The system must allow the the user to sign up
 *	The system must allow the the user to logout.
 *	The system must filter the post according to the people that user follows.
-## User requirements:
+### User requirements:
 *	The user must be able to signup into the system.
 *	The user must be able to log in to the system
 *	The user must be able to post a link of his/her choice.
