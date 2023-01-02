@@ -2,27 +2,27 @@
 ## Requirements ( Answering "WHAT" )
 The requirements specification of the application can be divided into two parts: User requirements and system requirements
 System requirements:
-*•	The system must allow the user to save the links of the resources
-*•	The system must allow the user to access the saved links
-*•	The system must allow the user to accumulate information in user account
-*•	The system must allow the user to group similar subject
-*•	The system must allow the user to add labels to the saved links
-*•	The system must allow the user to choose their privacy settings
-*•	The system must allow the user to access other public accounts
-*•	The system must allow the user to mark the read content as READ
-*•	The system must allow the user to discuss the topic with followers
-*•	The system must allow the user to request to follow other people
-*•	The system must allow the user to see the followers shared links
-*•	The system must suggest people to follow with similar labels
-*•	The system must suggest people to follow with similar saved resources links
-*•	The system must remind the user of the saved content
-*•	The system must show the number of followers that user has
-*•	The system must show the number of people the user is following 
-*•	The system must show the number of posts that the user has posted 
-*•	The system must allow the the user to sign in
-*•	The system must allow the the user to sign up
-*•	The system must allow the the user to logout.
-*•	The system must filter the post according to the people that user follows.
+*	The system must allow the user to save the links of the resources
+*	The system must allow the user to access the saved links
+*	The system must allow the user to accumulate information in user account
+*	The system must allow the user to group similar subject
+*	The system must allow the user to add labels to the saved links
+*	The system must allow the user to choose their privacy settings
+*	The system must allow the user to access other public accounts
+*	The system must allow the user to mark the read content as READ
+*	The system must allow the user to discuss the topic with followers
+*	The system must allow the user to request to follow other people
+*	The system must allow the user to see the followers shared links
+*	The system must suggest people to follow with similar labels
+*	The system must suggest people to follow with similar saved resources links
+*	The system must remind the user of the saved content
+*	The system must show the number of followers that user has
+*	The system must show the number of people the user is following 
+*	The system must show the number of posts that the user has posted 
+*	The system must allow the the user to sign in
+*	The system must allow the the user to sign up
+*	The system must allow the the user to logout.
+*	The system must filter the post according to the people that user follows.
 User requirements:
 *	The user must be able to signup into the system.
 *	The user must be able to log in to the system
