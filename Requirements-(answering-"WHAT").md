@@ -24,18 +24,18 @@ System requirements:
 *•	The system must allow the the user to logout.
 *•	The system must filter the post according to the people that user follows.
 User requirements:
-*•	The user must be able to signup into the system.
-*•	The user must be able to log in to the system
-*•	The user must be able to post a link of his/her choice.
-*•	The user must be able to add description to the link added.
-*•	The user must be able to like other posts
-*•	The user must be able to see other people’s post.
-*•	The user must be able to search for other users
-*•	The user must be able to visit other people’s profiles
-*•	The user must be able to see other users’ posts on their profile
-*•	The user must be able to follow other users
-*•	The user must be able to see the number of posts that the users have posted
-*•	The user must be able to logout of the system
+*	The user must be able to signup into the system.
+*	The user must be able to log in to the system
+*	The user must be able to post a link of his/her choice.
+*	The user must be able to add description to the link added.
+*	The user must be able to like other posts
+*	The user must be able to see other people’s post.
+*	The user must be able to search for other users
+*	The user must be able to visit other people’s profiles
+*	The user must be able to see other users’ posts on their profile
+*	The user must be able to follow other users
+*	The user must be able to see the number of posts that the users have posted
+*	The user must be able to logout of the system
 
 
 ## Eliciting questions for the requirements
